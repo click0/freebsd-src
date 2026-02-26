@@ -30,10 +30,6 @@
 #ifndef _SYS_JAIL_H_
 #define _SYS_JAIL_H_
 
-#ifndef _KERNEL
-#include <netinet/in.h>	/* struct in_addr, struct in6_addr for struct jail */
-#endif
-
 #ifdef _KERNEL
 struct jail_v0 {
 	u_int32_t	version;
